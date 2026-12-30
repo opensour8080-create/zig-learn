@@ -32,8 +32,7 @@ pub fn main() !void
 
 This rouhtly what the structure "std":
 
-
-std (std.zig)
+```std (std.zig)
 ├── debug/                  # Debugging and diagnostics
 │   ├── print()             # Quick console output
 │   └── assert()            # Runtime/comptime condition checks
@@ -56,7 +55,7 @@ std (std.zig)
 ├── net/                    # Networking and sockets
 ├── ArrayList               # Re-exported to std root (from array_list.zig)
 └── StringHashMap           # Re-exported to std root (from hash_map.zig)
-
+```
 
 
 
