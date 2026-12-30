@@ -21,14 +21,14 @@ pub fn main() !void
 
 
 >[Language features] 
-
-- @ - compiler built-in functions. They are perfomed by the compiler itself, rather by ordinary code.
-
-- !void - it is type void with error union. We dont have operator return -1; (or 1). !void just simplefies the coding process. 
-
-- .{...} - box for data(tuple or strucure).
-
-- const name = @import("library-name");  -  suntax specific by Zig. std(standart library modules) - a collection of built-in data structures, allocators, I/O tools, OS buildings and another things. We using variable because in Zig no concept of modules or preprocessors. Any zig-file - it is structure, @import("...") -  its a compiler function, that returns type of this structure, also because of this we using const(structure must need be fixed before the file willif launched).
+>
+> - ```@``` - compiler built-in functions. They are perfomed by the compiler itself, rather by ordinary code.
+>
+>- ```!void``` - it is type void with error union. We dont have operator return -1; (or 1). !void just simplefies the coding process. 
+>
+> - ```.{...}``` - box for data(tuple or strucure).
+>
+> - ```const``` name = @import("library-name");  -  syntax specific by Zig. std(standart library modules) - a collection of built-in data structures, allocators, I/O tools, OS buildings and another things. We using variable because in Zig no concept of modules or preprocessors. Any zig-file - it is structure, @import("...") -  its a compiler function, that returns type of this structure, also because of this we using const(structure must need be fixed before the file willif launched).
 
 This rouhtly what the structure "std":
 
